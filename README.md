@@ -1,5 +1,3 @@
-# FUTURE_DS_03
-Marketing funnel and conversion analysis using Python: where prospects drop off and which channels convert best. Data Science & Analytics internship task at Future Interns.
 # Marketing Funnel and Conversion Analysis
 
 Task 3 of my Data Science & Analytics internship at Future Interns. I analyzed marketing lead data to see how many leads become deals, which channels convert best and how long closing takes.
